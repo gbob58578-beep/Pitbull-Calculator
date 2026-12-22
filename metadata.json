@@ -1,0 +1,6 @@
+{
+  "name": "Pitbull Calculator",
+  "description": "Fast, mobile-first veterinary calculators and evidence-based care guides for Pitbull-type dog owners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
